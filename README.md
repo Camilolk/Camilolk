@@ -1,37 +1,69 @@
-# ¡Hola! Soy Jhon Stiven 👋
+# Jhon Stiven Goez Miranda
 
-**Desarrollador autodidacta en formación | Python · JavaScript · IA · Desarrollo de software**
+**Junior Software Developer | Python · JavaScript · Applied AI · Automation**
 
-Estoy construyendo proyectos propios para aprender, resolver problemas y explorar cómo la tecnología puede hacer más útiles las herramientas digitales. Me interesan especialmente el desarrollo de aplicaciones, la inteligencia artificial, la automatización y el soporte técnico.
+📍 Apartadó, Colombia · Open to remote opportunities in Colombia and internationally
 
-## Sobre mí
+[Español](#español) · [English](#english)
 
-- 📍 Apartadó, Antioquia, Colombia.
-- 💻 Aprendizaje autónomo en programación y sistemas informáticos.
-- 🧠 Interés en Python, JavaScript, APIs, inteligencia artificial y desarrollo web.
-- 🛠️ Experiencia práctica creando y probando proyectos desde Android y entornos Linux/Termux.
-- 🌱 En constante aprendizaje y mejora de mis habilidades.
+## Español
 
-## Proyectos
+Soy desarrollador autodidacta en formación y Técnico Laboral por Competencias como Inspector de Productos. Combino experiencia laboral en gestión de inventarios con proyectos personales de desarrollo de software, automatización y soporte informático.
+
+Tengo experiencia práctica en el manejo de herramientas de inteligencia artificial: integración de APIs de modelos de lenguaje, uso de modelos locales, diseño de prompts, automatización de flujos de trabajo y desarrollo asistido por IA. Me interesa construir soluciones útiles y validar sus resultados mediante pruebas.
+
+### Proyectos destacados
 
 | Proyecto | Descripción |
-|---|---|
-| [Solvexxa AI](https://github.com/Camilolk/solvexxa-ai) | Asistente personal de IA orientado a programación, con interfaz web y backend basado en Cloudflare Workers. |
-| [NION RPG Translator](https://github.com/Camilolk/NION-RPG-TRANSLATOR-) | Herramienta en Python para trabajar con archivos de juegos RPG Maker y apoyar su traducción, protegiendo códigos y elementos importantes del texto. |
-| [Termux Bridge](https://github.com/Camilolk/termux-bridge) | Puente de diagnóstico local para ejecutar operaciones controladas desde un entorno Android/Termux. |
-| [DEVA-DRAW](https://github.com/Camilolk/DEVA-DRAW) | Proyecto Android de asistencia para actividades de dibujo. |
+| --- | --- |
+| [NION RPG Translator](https://github.com/Camilolk/NION-RPG-TRANSLATOR-) | Localización de juegos RPG Maker con Python, memoria de traducción, protección de códigos y modelos locales. |
+| [Solvexxa AI](https://github.com/Camilolk/solvexxa-ai) | Aplicación web progresiva de chat con IA, IndexedDB y Cloudflare Workers. |
+| [Magician Discord Bot](https://github.com/Camilolk/Magician-Discord-Bot-) | Bot de catálogo y búsqueda de novelas con Python y SQLite. |
+| [Termux Bridge](https://github.com/Camilolk/termux-bridge) | Puente experimental para automatización controlada de tareas en Android y la nube. |
+| [DEVA DRAW](https://github.com/Camilolk/DEVA-DRAW) | Prototipo Android de procesamiento de imágenes y reproducción de trazos. |
 
-## Tecnologías y herramientas
+### Competencias
 
-- **Lenguajes:** Python, JavaScript.
-- **Desarrollo:** HTML, CSS, React, Vite, APIs.
-- **Herramientas:** Git, GitHub, Termux, Cloudflare Workers.
-- **Áreas de interés:** inteligencia artificial, automatización, desarrollo web y soporte técnico.
+- **Programación:** Python, JavaScript, HTML, CSS.
+- **Desarrollo web:** React, Vite, APIs REST, PWA.
+- **Inteligencia artificial aplicada:** LLM, llama.cpp, OpenRouter, prompting, desarrollo asistido por IA.
+- **Datos e infraestructura:** SQLite, JSON, IndexedDB, Cloudflare Workers.
+- **Herramientas:** Git, GitHub, GitHub Actions, Windows, Linux y Termux.
+- **Soporte técnico:** diagnóstico de software y hardware, instalación y configuración de sistemas.
 
-## Objetivo
-
-Seguir desarrollando proyectos reales, fortalecer mis fundamentos de programación y aportar soluciones útiles mediante la tecnología.
+Busco oportunidades junior en desarrollo de software, automatización, soporte TI y aplicaciones de inteligencia artificial.
 
 ---
 
-🌐 [Visita mi perfil de GitHub](https://github.com/Camilolk)
+## English
+
+I am a self-taught aspiring software developer with a vocational qualification in product inspection and practical work experience in inventory management. I build personal software projects focused on automation, applied AI and technical problem-solving.
+
+I have hands-on experience using AI tools, integrating language model APIs, working with local models, designing prompts, automating workflows and using AI-assisted development. I aim to build useful solutions and validate their results through testing.
+
+### Featured projects
+
+| Project | Description |
+| --- | --- |
+| [NION RPG Translator](https://github.com/Camilolk/NION-RPG-TRANSLATOR-) | Python-based RPG Maker localization with translation memory, control-code preservation and local language models. |
+| [Solvexxa AI](https://github.com/Camilolk/solvexxa-ai) | AI chat progressive web app using IndexedDB and Cloudflare Workers. |
+| [Magician Discord Bot](https://github.com/Camilolk/Magician-Discord-Bot-) | Novel catalog and search bot built with Python and SQLite. |
+| [Termux Bridge](https://github.com/Camilolk/termux-bridge) | Experimental bridge for controlled task automation between Android and cloud services. |
+| [DEVA DRAW](https://github.com/Camilolk/DEVA-DRAW) | Android prototype for image processing and stroke reproduction. |
+
+### Technical skills
+
+- **Languages:** Python, JavaScript, HTML, CSS.
+- **Web:** React, Vite, REST APIs, PWA.
+- **Applied AI:** LLMs, llama.cpp, OpenRouter, prompt design, AI-assisted development.
+- **Data and infrastructure:** SQLite, JSON, IndexedDB, Cloudflare Workers.
+- **Tools:** Git, GitHub, GitHub Actions, Windows, Linux, Termux.
+- **IT support:** hardware and software troubleshooting, system installation and configuration.
+
+**Career interests:** Junior Software Developer, Automation, IT Support and Applied AI.
+
+Projects are personal and experimental; see each repository for its current status and limitations.
+
+---
+
+[GitHub](https://github.com/Camilolk)
