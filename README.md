@@ -12,7 +12,13 @@ Soy desarrollador autodidacta en formación y Técnico Laboral por Competencias 
 
 Tengo experiencia práctica en el manejo de herramientas de inteligencia artificial: integración de APIs de modelos de lenguaje, uso de modelos locales, diseño de prompts, automatización de flujos de trabajo y desarrollo asistido por IA. Me interesa construir soluciones útiles y validar sus resultados mediante pruebas.
 
-### Proyectos destacados
+### Proyecto principal: Aevyron Inventory
+
+Sistema web bilingüe de gestión de inventarios con React, TypeScript, FastAPI, SQLite y Docker. Incluye roles de usuario, control de existencias, gráficos, informes PDF/Excel/CSV y análisis basado en reglas.
+
+**[Probar demo pública sin registro](https://aevyron-inventory.onrender.com)** · [Código fuente](https://github.com/Camilolk/Aevyron-inventory-)
+
+### Otros proyectos destacados
 
 | Proyecto | Descripción |
 | --- | --- |
@@ -24,10 +30,10 @@ Tengo experiencia práctica en el manejo de herramientas de inteligencia artific
 
 ### Competencias
 
-- **Programación:** Python, JavaScript, HTML, CSS.
-- **Desarrollo web:** React, Vite, APIs REST, PWA.
+- **Programación:** Python, JavaScript, TypeScript, HTML, CSS.
+- **Desarrollo web:** React, Vite, FastAPI, APIs REST, PWA.
 - **Inteligencia artificial aplicada:** LLM, llama.cpp, OpenRouter, prompting, desarrollo asistido por IA.
-- **Datos e infraestructura:** SQLite, JSON, IndexedDB, Cloudflare Workers.
+- **Datos e infraestructura:** SQLite, Docker, JSON, IndexedDB, Cloudflare Workers.
 - **Herramientas:** Git, GitHub, GitHub Actions, Windows, Linux y Termux.
 - **Soporte técnico:** diagnóstico de software y hardware, instalación y configuración de sistemas.
 
@@ -41,7 +47,13 @@ I am a self-taught aspiring software developer with a vocational qualification i
 
 I have hands-on experience using AI tools, integrating language model APIs, working with local models, designing prompts, automating workflows and using AI-assisted development. I aim to build useful solutions and validate their results through testing.
 
-### Featured projects
+### Flagship project: Aevyron Inventory
+
+Bilingual inventory management web application built with React, TypeScript, FastAPI, SQLite and Docker. Features role-based access, stock tracking, charts, PDF/Excel/CSV reports and rule-based analytics.
+
+**[Try the public demo — no registration](https://aevyron-inventory.onrender.com)** · [Source code](https://github.com/Camilolk/Aevyron-inventory-)
+
+### Other featured projects
 
 | Project | Description |
 | --- | --- |
@@ -54,9 +66,9 @@ I have hands-on experience using AI tools, integrating language model APIs, work
 ### Technical skills
 
 - **Languages:** Python, JavaScript, HTML, CSS.
-- **Web:** React, Vite, REST APIs, PWA.
+- **Web:** React, Vite, FastAPI, REST APIs, PWA.
 - **Applied AI:** LLMs, llama.cpp, OpenRouter, prompt design, AI-assisted development.
-- **Data and infrastructure:** SQLite, JSON, IndexedDB, Cloudflare Workers.
+- **Data and infrastructure:** SQLite, Docker, JSON, IndexedDB, Cloudflare Workers.
 - **Tools:** Git, GitHub, GitHub Actions, Windows, Linux, Termux.
 - **IT support:** hardware and software troubleshooting, system installation and configuration.
 
